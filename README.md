@@ -4,7 +4,7 @@
 
 POWER LED is a unique take on the traditional LED power-indicator design: originally designed for combat robotics, but it's ideal for any application requiring a small easy-to-use panel mount LED. 
 
-Designed and built in [Christchurch, New Zealand ](https://www.google.co.nz/maps/place/Christchurch+New+Zealand) by Connor Benton, visit [cb-technology](https://www.cb-technology.co.nz/) for details.
+Developed, assembled, and tested in [Christchurch, New Zealand](https://www.google.co.nz/maps/place/Christchurch+New+Zealand), by Connor Benton.
 
 ## FEATURES
 
@@ -19,6 +19,12 @@ Designed and built in [Christchurch, New Zealand ](https://www.google.co.nz/maps
 - **Input Voltage:** 3V3, 5V, and 12V options
 - **Current Consumption:** 10mA max
 - **Mounting Fasteners:** M2
+
+## PACKAGE INCLUDES
+
+- 1x POWER LED
+- 2x M2x6 for Mounting
+- 2x M2 Nylock for Mounting 
 
 ## MOUNTING HOLE PATTERN 
 Note: If you do not have an appropriate drill-bit for the two mounting holes, a standard 2[mm] will also work.
