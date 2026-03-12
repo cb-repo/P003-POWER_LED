@@ -8,16 +8,16 @@ Developed, assembled, and tested in [Christchurch, New Zealand](https://www.goog
 
 ## FEATURES
 
-- Massive range of input voltage options.
-- Consistent LED brightness across all input voltages.
-- Threaded bosses to allow easy mounting without the need for additional nuts
-- Red LED colour chosen for its visibility.
+- Large range of input voltage options.
+- Easy mounting using included threaded bosses.
+- Red LED colour.
+- Single power input simplifying assembly.
 
 ## SPECIFICATIONS
 - **Dimensions:** 7x17x4 mm
 - **Weight:** 1.0g *excl mounting fasteners*
-- **Input Voltage:** 5-69.6V (2-16s LiHV)
-- **Current Consumption:** 12mA 
+- **Input Voltage:** 9-52.2V (3-12s LiHV)
+- **Current Consumption:** 5mA 
 - **Mounting Fasteners:** M3
 - **Mounting Hole Pich:** 10mm
 
