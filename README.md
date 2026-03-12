@@ -1,6 +1,6 @@
-# POWER LED v1.0
+# POWER LED v2.0
 
-<img src="assets/POWER_LED_FRONT.png" width="400"> <img src="assets/POWER_LED_REAR.png" width="400">
+<img src="assets/POWER_LED_FRONT.JPG" width="400"> <img src="assets/POWER_LED_REAR.JPG" width="400">
 
 POWER LED is a unique take on the traditional LED power-indicator design: originally designed for combat robotics, but it's ideal for any application requiring a small easy-to-use panel mount LED. 
 
@@ -8,25 +8,20 @@ Developed, assembled, and tested in [Christchurch, New Zealand](https://www.goog
 
 ## FEATURES
 
-- Multiple voltage input options to suit most applications.
-- Small form-factor and low-profile design allow the LED to be tucked into tighter areas that simmilar products
-- Reverse-mount LED allows for flush and secure mounting in high impact environments. 
+- Massive range of input voltage options.
+- Consistent LED brightness across all input voltages.
+- Threaded bosses to allow easy mounting without the need for additional nuts
 - Red LED colour chosen for its visibility.
 
 ## SPECIFICATIONS
-- **Dimensions:** 14.0x7.5x1.3 mm
-- **Weight:** 0.2g *excluding wires or mounting fasteners*
-- **Input Voltage:** 3V3, 5V, and 12V options
-- **Current Consumption:** 10mA max
-- **Mounting Fasteners:** M2
+- **Dimensions:** 7x17x4 mm
+- **Weight:** 1.0g *excl mounting fasteners*
+- **Input Voltage:** 5-69.6V (2-16s LiHV)
+- **Current Consumption:** 12mA 
+- **Mounting Fasteners:** M3
+- **Mounting Hole Pich:** 10mm
 
 ## PACKAGE INCLUDES
 
 - 1x POWER LED
-- 2x M2x6 for Mounting
-- 2x M2 Nylock for Mounting 
-
-## MOUNTING HOLE PATTERN 
-Note: If you do not have an appropriate drill-bit for the two mounting holes, a standard 2[mm] will also work.
-
-<img src="assets/MOUNT_TEMPLATE.png" width="500">
+- 2x M3x8 CSK for Mounting
